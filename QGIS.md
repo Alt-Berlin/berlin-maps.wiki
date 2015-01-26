@@ -32,4 +32,4 @@ To check that the map was georeferenced correctly, you can use a base map from a
 
 ## Vectorize Map Information
 
-When vectorizing information, please make sure to use the Berlin maps as a reference (and not other maps such as Google's) to avoid copyright issues.
+When vectorizing information, please make sure to use maps where we have usage rights as a reference (and not other maps such as Google's) to avoid copyright issues.
