@@ -1,5 +1,10 @@
 ## Install QGIS
 
+Follow the discriptions on the [Download QGIS page](https://www.qgis.org/en/site/forusers/download.html). For Mac OS X, you need to download:
+* GDAL Complete 1.11 framework package
+* Matplotlib Python module
+* QGIS (latest version)
+
 ## Georeference Historic Berlin Maps
 
 When importing historic maps as raster maps (images), you have to assign coordinates to the map to place the map at the correct location in a process called georeferencing.
