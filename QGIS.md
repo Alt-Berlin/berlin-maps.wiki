@@ -26,7 +26,9 @@ When importing historic maps as raster maps (images), you have to assign coordin
   * **Load in QGIS when done**: enable to automatically create a layer after georeferencing 
 * Click **File > Start georeferencing**
 
-Georferencing will take a while. Afterwards, you'll have a new layer with the georeferenced raster map. (If not, add layer manually with **Layer > Add Layer > Add Raster Layer...**)
+Georeferencing will take a while. Afterwards, you'll have a new layer with the georeferenced raster map. (If not, add layer manually with **Layer > Add Layer > Add Raster Layer...**.)
+
+To check that the map was georeferenced correctly, you can use a base map from a known good source such as Google or Open Street Map. Unfortunately, the [Open Layers plugin](https://plugins.qgis.org/plugins/openlayers_plugin/) was broken at the time of writing this article. Instead, follow [this advice](http://gis.stackexchange.com/questions/127175/open-layer-plugin-in-qgis-2-6-1-crashes-and-errors-with-zoom/127519#127519) and add [this Google Maps XML file](http://www.gdal.org/frmt_wms_googlemaps_tms.xml) as raster layer with **Layer > Add Layer > Add Raster layer**.
 
 ## Vectorize Map Information
 
