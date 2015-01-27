@@ -1,4 +1,4 @@
-## Install QGIS
+## Install QGIS (OS X)
 
 Follow the discriptions on the [Download QGIS page](https://www.qgis.org/en/site/forusers/download.html). For Mac OS X, you need to download:
 * GDAL Complete 1.11 framework package or later
@@ -28,7 +28,23 @@ When importing historic maps as raster maps (images), you have to assign coordin
 
 Georeferencing will take a while. Afterwards, you'll have a new layer with the georeferenced raster map. (If not, add layer manually with **Layer > Add Layer > Add Raster Layer...**.)
 
-To check that the map was georeferenced correctly, you can use a base map from a known good source such as Google or Open Street Map. Unfortunately, the [Open Layers plugin](https://plugins.qgis.org/plugins/openlayers_plugin/) was broken at the time of writing this article. Instead, follow [this advice](http://gis.stackexchange.com/questions/127175/open-layer-plugin-in-qgis-2-6-1-crashes-and-errors-with-zoom/127519#127519) and add [this Google Maps XML file](http://www.gdal.org/frmt_wms_googlemaps_tms.xml) as raster layer with **Layer > Add Layer > Add Raster layer**.
+## Add Base Layer for Reference
+
+To check that the map was georeferenced correctly, you can use a base map from a known good source such as Google or Open Street Map as a reference. 
+
+* Open Layers plugin: Unfortunately, the [Open Layers plugin](https://plugins.qgis.org/plugins/openlayers_plugin/) was broken at the time of writing this article (zoom didn't work with QGIS 2.6.1, OS X). Once fixed, this plugin will allow you to easily add map layers from different online sources.
+* Google Maps: To manually add Google Maps, follow [this advice](http://gis.stackexchange.com/questions/127175/open-layer-plugin-in-qgis-2-6-1-crashes-and-errors-with-zoom/127519#127519) and add [this Google Maps XML file](http://www.gdal.org/frmt_wms_googlemaps_tms.xml) as raster layer with **Layer > Add Layer > Add Raster layer**.
+* Berlin Orthophotos: Berlin's geoportal offers satellite images with high resolution with a very permissible license.
+  * WMS: Add `http://fbinter.stadt-berlin.de/fb/wms/senstadt/k_luftbild2014` in **Layer > Add Layer > Add WMS/WMTS Layer**
+  * Offline: Download satellite images and add them as raster layer (see below)
+
+Using the offline Berlin Orthophotos is the best solution because it works offline (avoids reloading images every time you move the map in QGIS), the maps have a very permissible license and the images have a very high resolution. Unfortunately, the images come in a format called ECW, which is a pain to set up (OS X):
+* Make sure you have QGIS 2.6.1 with GDAL Complete 1.11 from [here](http://www.kyngchaos.com/software/frameworks#gdal_complete)
+* Download and install [ECW plugin v1.11.0-1](http://www.kyngchaos.com/software/frameworks#gdal_complete)
+* After the ECW installation, follow the instructions in `VERY IMPORTANT POST INSTALL.textClipping` that's part of the ECW install package to install the binary drivers for ECW support. In short, this involves downloading the [ERDAS ECW/JP2 SDK v5.1 (MacOSX)](http://download.intergraph.com/download-portal) and copying files into the GDAL installation directories.
+* Download some ECW files from the Orthophotos 2014 set, for example [392_5820](http://fbarc.stadt-berlin.de/FIS_Broker_Atom/DOP/dop20c_2014/dop20_392_5820.ecw.ZIP), which includes Alexanderplatz.
+* Open QGIS, **Layer > Add Layer > Add Raster Layer...** and open the `.ecw` that's part of the downloaded zip file.
+* Use ETRS89/UTM zone 33N (EPSG:25833) as the coordinate system
 
 ## Vectorize Map Information
 
