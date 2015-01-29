@@ -33,7 +33,7 @@ Georeferencing will take a while. Afterwards, you'll have a new layer with the g
 To check that the map was georeferenced correctly, you can use a base map from a known good source such as Google or Open Street Map as a reference. 
 
 * Open Layers plugin: Unfortunately, the [Open Layers plugin](https://plugins.qgis.org/plugins/openlayers_plugin/) was broken at the time of writing this article (zoom didn't work with QGIS 2.6.1 on OS X). Once fixed, this plugin will allow you to easily add map layers from different online sources.
-* Google Maps: To manually add Google Maps, follow [this advice](http://gis.stackexchange.com/questions/127175/open-layer-plugin-in-qgis-2-6-1-crashes-and-errors-with-zoom/127519#127519) and add [this Google Maps XML file](http://www.gdal.org/frmt_wms_googlemaps_tms.xml) as raster layer with **Layer > Add Layer > Add Raster layer**.
+* Google Maps: To manually add Google Maps, follow [this advice](http://gis.stackexchange.com/questions/127175/open-layer-plugin-in-qgis-2-6-1-crashes-and-errors-with-zoom/127519#127519) and add [this Google Maps XML file](http://www.gdal.org/frmt_wms_googlemaps_tms.xml) as raster layer with **Layer > Add Layer > Add Raster layer** ([more XML files](http://code.metager.de/source/xref/lib/gdal/frmts/wms/)).
 * Berlin Orthophotos: Berlin's geoportal offers satellite images with high resolution with a very permissible license.
   * WMS: Add `http://fbinter.stadt-berlin.de/fb/wms/senstadt/k_luftbild2014` in **Layer > Add Layer > Add WMS/WMTS Layer**
   * Offline: Download satellite images and add them as raster layer (see below)
