@@ -11,7 +11,7 @@ The resulting file is an SQLite database that includes the vector data.
 
 ## Decode Vector Data in MBTiles Format
 
-MBTiles files can be read with the `sqlite3` tool (preinstall on Mac OS X).
+MBTiles files can be read with the `sqlite3` tool (preinstalled on Mac OS X).
 
 ```
 $ sqlite3 test.mbtiles 
@@ -20,5 +20,6 @@ Enter ".help" for usage hints.
 sqlite> .tables
 geocoder_data  grid_key       grids          keymap         metadata     
 grid_data      grid_utfgrid   images         map            tiles        
-sqlite>
+sqlite> select value from metadata where name = "format";
+pbf
 ```
