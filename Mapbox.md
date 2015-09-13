@@ -20,6 +20,13 @@ Enter ".help" for usage hints.
 sqlite> .tables
 geocoder_data  grid_key       grids          keymap         metadata     
 grid_data      grid_utfgrid   images         map            tiles        
+```
+
+The MBTiles database contains vector data if the format specifier returns `pbf` (i.e. [Protocol Buffers](https://developers.google.com/protocol-buffers/?hl=en)):
+
+```
 sqlite> select value from metadata where name = "format";
 pbf
 ```
+
+
