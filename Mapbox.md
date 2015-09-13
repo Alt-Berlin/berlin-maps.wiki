@@ -10,3 +10,15 @@ Mapbox Studio allows to export vector data sources in the MBTiles format:
 The resulting file is an SQLite database that includes the vector data.
 
 ## Decode Vector Data in MBTiles Format
+
+MBTiles files can be read with the `sqlite3` tool (preinstall on Mac OS X).
+
+```
+$ sqlite3 test.mbtiles 
+SQLite version 3.8.5 2014-08-15 22:37:57
+Enter ".help" for usage hints.
+sqlite> .tables
+geocoder_data  grid_key       grids          keymap         metadata     
+grid_data      grid_utfgrid   images         map            tiles        
+sqlite>
+```
