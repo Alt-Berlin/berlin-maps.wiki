@@ -31,11 +31,11 @@ pbf
 
 Use the following steps to export vector data:
 - `.dump images`, then choose a tile ID to export (e.g. `f93dd1408623fbc191025a00e057a338`)
-- Use this tile ID to extract the zipped PBF data into a file 
+- Use this tile ID to extract the zipped PBF data into a file (e.g. named `tile_data.zip`) 
 ```
 sqlite3 de.mbtiles "select quote(images.tile_data) from images where images.tile_id = 'f93dd1408623fbc191025a00e057a338';" | cut -d "'" -f2 | xxd -r -p > tile_data.zip
 ```
-- Unzip the resulting file by double-clicking on it
+- Unzip the resulting file by double-clicking on it (results in a file called `tile_data`)
 - Install the `protobuffer` tool if necessary via `brew install protobuf`
 - Download the [latest PBF schema file](https://github.com/mapbox/vector-tile-spec) for Mapbox's vector tiles
 - Use the schema file to look at the contents of the data:
