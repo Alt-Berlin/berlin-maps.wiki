@@ -29,4 +29,9 @@ sqlite> select value from metadata where name = "format";
 pbf
 ```
 
-
+Use the following steps to export vector data:
+- `.dump images`, then choose a tile ID to export (e.g. "f93dd1408623fbc191025a00e057a338")
+- Use this tile ID to extract the zipped PBF data into a file 
+```
+sqlite3 de.mbtiles "select quote(images.tile_data) from images where images.tile_id = 'f93dd1408623fbc191025a00e057a338';" | cut -d "'" -f2 | xxd -r -p > tile_data.zip
+```
