@@ -3,7 +3,7 @@
 Follow the discriptions on the [Download QGIS page](https://www.qgis.org/en/site/forusers/download.html). For Mac OS X, you need to download:
 * GDAL Complete 1.11 framework package or later (including NumPy)
 * Matplotlib Python module
-* QGIS 2.6.1 or later
+* QGIS 2.12 or later
 
 ## Georeference Historic Berlin Maps
 
