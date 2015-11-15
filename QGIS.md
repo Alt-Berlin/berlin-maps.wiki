@@ -17,7 +17,9 @@ When importing historical maps as raster maps (images), you have to assign coord
 * Next, you'll have to assign coordinates to points on the map so that QGIS knows where the map is located. The more precise you work here, the better the results will be.
   * Reference points for the Berlin 1690 map are again given on the download page (bottom left: 23100/19600, top right: 26300/22600). This coordinates are in the coordinates system of the map (Soldner Berlin). 
   * Zoom in to the left corner of the map, select the **Edit > Add point** tool and click the corner of the map image. Enter 23100 for X / East and 19600 for Y / North in the **Enter map coordinates** dialog.
-  * Do the same for the top right corner.
+  * Use the image size (3662 × 3497) as source X/Y
+  * Doing the same for all corners will give you 4 reference points
+  * Adding more reference points will give more accurate results (see below for common reference points, [this list](https://github.com/Alt-Berlin/berlin-maps/blob/master/qgis/layers/Base%20Maps/Berlin1690.points) is the final result)
 * Open the **Settings > Transform settings** dialog to change the output configuration. For the Berlin 1690 map, you want to minimize distortion and modification because the map is already in a the right output format.
   * **Transform typ**: Thin Plate Spline (transforms the image so that all reference points map exactly)
   * **Output raster**: a file name of your chosing
@@ -27,6 +29,11 @@ When importing historical maps as raster maps (images), you have to assign coord
 * Click **File > Start georeferencing**
 
 Georeferencing will take a while. Afterwards, you'll have a new layer with the georeferenced raster map. (If not, add layer manually with **Layer > Add Layer > Add Raster Layer...**.)
+
+Common reference points:
+- Nikolaikirche (NW corner): 25180.244,21109.930
+- Marienkirche (SW corner): 25149.560,21505.960
+- Friedrichswerdersche Kirche (round front side): 24517.297,21030.755
 
 ## Add Base Layer for Reference
 
