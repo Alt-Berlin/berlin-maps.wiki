@@ -6,9 +6,9 @@
 
 ## Mapbox
 
-* [Export Vector Data from Mapbox Studio](https://github.com/Alt-Berlin/altberlin-maps/wiki/Mapbox#export-vector-data-from-mapbox-studio)
-* [Decode Vector Data in MBTiles Format](https://github.com/Alt-Berlin/altberlin-maps/wiki/Mapbox#decode-vector-data-in-mbtiles-format)
+* [Export Vector Data from Mapbox Studio](https://github.com/Alt-Berlin/berlin-maps/wiki/Mapbox#export-vector-data-from-mapbox-studio)
+* [Decode Vector Data in MBTiles Format](https://github.com/Alt-Berlin/berlin-maps/wiki/Mapbox#decode-vector-data-in-mbtiles-format)
 
 ## PostGIS
 
-* [Install PostGIS](https://github.com/Alt-Berlin/altberlin-maps/wiki/PostGIS#install-postgis)
+* [Install PostGIS](https://github.com/Alt-Berlin/berlin-maps/wiki/PostGIS#install-postgis)
