@@ -4,6 +4,9 @@ Follow the discriptions on the [Download QGIS page](https://www.qgis.org/en/site
 * GDAL Complete 1.11 framework package or later (including NumPy)
 * Matplotlib Python module
 * QGIS 2.12 or later
+* Install the following QGIS plugins (Plugins > Manage and Install Plugins...)
+  * QuickMapServices (to use OSM as a base map for creating data)
+  * Georeferencer GDAL (to create new georeferenced base maps)
 
 If you want to easily execute the GDAL command line tools, add the Programs folder to your shell path. For example add this to your `~/.bash_profile`:
 
