@@ -1,9 +1,15 @@
 ## Install QGIS (OS X)
 
-Follow the discriptions on the [Download QGIS page](https://www.qgis.org/en/site/forusers/download.html). For Mac OS X, you need to download:
+Follow the discriptions on the [Download QGIS page](https://www.qgis.org/en/site/forusers/download.html). For Mac OS X, you need to download and install:
 * GDAL Complete 1.11 framework package or later (including NumPy)
 * Matplotlib Python module
 * QGIS 2.12 or later
+
+If you want to easily execute the GDAL command line tools, add the Programs folder to your shell path. For example add this to your `~/.bash_profile`:
+
+```
+export PATH=/Library/Frameworks/GDAL.framework/Programs:$PATH
+```
 
 ## Georeference Historical Berlin Maps
 
