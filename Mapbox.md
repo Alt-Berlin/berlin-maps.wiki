@@ -11,13 +11,13 @@ The resulting file is an SQLite database that includes the vector data.
 
 ## Decode Vector Data in MBTiles Format
 
-## Use mb-util
+## Use mb-util to extract pbf data
 - Install `mb-util` with `easy_install mbutil` [GitHub](https://github.com/mapbox/mbutil)
 - Convert mbtiles file, e.g. `mb-util roads_1690.mbtiles roads_1690`. This will create a directory with tiles for all zoom levels.
 - Unzip a tile (e.g. by renaming 21493.png into 21493.zip and double-clicking on it)
 - Decode the tile in pbf format via the `protoc` tool mentioned below
 
-## Extract Data Directly from SQLite
+## Use SQLite to extract pbf data
 MBTiles files can be read with the `sqlite3` tool (preinstalled on Mac OS X).
 
 ```
@@ -43,6 +43,8 @@ Use the following steps to export vector data:
 sqlite3 de.mbtiles "select quote(images.tile_data) from images where images.tile_id = 'f93dd1408623fbc191025a00e057a338';" | cut -d "'" -f2 | xxd -r -p > tile_data.zip
 ```
 - Unzip the resulting file by double-clicking on it (results in a file called `tile_data`)
+
+## Decode pbf data
 - Install the `protobuffer` tool if necessary via `brew install protobuf`
 - Download the [latest PBF schema file](https://github.com/mapbox/vector-tile-spec) for Mapbox's vector tiles
 - Use the schema file to look at the contents of the data:
